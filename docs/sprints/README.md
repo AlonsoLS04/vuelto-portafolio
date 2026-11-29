@@ -10,7 +10,8 @@
 | [6](sprint-06.md) | 2026-11-12 → 15 | Lectura de vouchers resiliente | v1.1.0 | ✅ Cerrado |
 | [7](sprint-07.md) | 2026-11-15 → 20 | Información de IA en las tarjetas | v1.2.0 | ✅ Cerrado |
 | [8](sprint-08.md) | 2026-11-21 → 23 | Identidad visual | v1.3.0 | ✅ Cerrado |
-| [9](../sprint_actual.md) | por definir | por definir | — | ⏳ Por planificar |
+| [9](sprint-09.md) | 2026-11-24 → 29 | Lectura confiable | v1.4.0 | ✅ Cerrado |
+| [10](../sprint_actual.md) | por definir | por definir | — | ⏳ Por planificar |
 
 > **Cómo se reconstruyeron los Sprints 1–4.** Se desarrollaron como iteraciones cortas con asistencia de IA
 > (Claude) y se documentaron en formato Scrum el 2026-11-07. Las fechas, el alcance y el incremento salen de

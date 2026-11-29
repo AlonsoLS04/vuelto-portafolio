@@ -3,6 +3,19 @@
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y versionado [SemVer](https://semver.org/lang/es/).
 Cada sprint cerrado genera una versión. Las versiones 0.1.0–0.4.0 se registraron de forma retroactiva.
 
+## [1.4.0] - 2026-11-29 — Sprint 9: Lectura confiable
+### Añadido
+- [HU-13.7] Web y bot resaltan una fecha leída de una foto que es futura o de hace más de 30 días y ofrecen "Usar hoy".
+- [DT-14] La web acepta la lista de modelos de IA en el mismo formato que el bot y avisa al arrancar si un modelo no existe.
+- [DT-15] El registro de lecturas de IA distingue un error de configuración de un reintento normal, en web y bot.
+- [DT-16] Si falta la clave de la IA, la web lo avisa al arrancar y muestra un mensaje claro, sin "Reintentar".
+- [SP-5] Decisión de la base de datos que reemplazará a Google Sheets: PostgreSQL con separación por usuario (ADR-014). Sin cambios en la app todavía.
+### Cambiado
+- [HU-13.7] La web ya no cambia en silencio una fecha leída futura: la decide la confirmación.
+- [DT-12] La web reintenta ante errores de red con espera creciente, igual que el bot.
+### Corregido
+- [BUG-2] El bot lee montos escritos con el símbolo antiguo `S/.`.
+
 ## [1.3.0] - 2026-11-23 — Sprint 8: Identidad visual
 ### Añadido
 - [SP-6] Dirección visual elegida por el PO entre 4 prototipos: fondo casi negro, acento verde lima y tipografía Space Grotesk.

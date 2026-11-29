@@ -122,6 +122,8 @@ y deja los datos en una hoja estructurada lista para analizar en Power BI.
 | HU-13.5 | Como usuario, quiero que la imagen se comprima antes de enviarse a la IA, para que la lectura sea más rápida y falle menos. | 6 |
 | HU-13.4 | Como Product Owner, quiero que cada fallo de la IA quede registrado, para medir con qué frecuencia pasa. | 6 |
 
+| HU-13.7 | Como usuario, quiero que si la fecha leída de una foto es futura o de hace más de 30 días, la confirmación la resalte y me proponga la de hoy (web y bot). | 9 |
+
 - **HU-13.6** (proveedor de IA de respaldo de otra empresa): **descartada (W)** por el PO el 2026-11-15. Vuelto usa un solo proveedor (Gemini) con un modelo de respaldo (HU-13.1). Ver [ADR-003](decisiones/ADR-003-extractor-gemini-con-alternativa-claude.md).
 
 ## Épica IA — Información de IA en las tarjetas
@@ -133,6 +135,14 @@ y deja los datos en una hoja estructurada lista para analizar en Power BI.
 
 - **Sin confianza:** HU-IA.3 iba a guardar también la confianza de la IA, pero el modelo no la devuelve y el valor que se mostraba era fijo. Decisión del PO (2026-11-20): no se guardan datos inventados.
 - **BUG-1** (coherencia entre tipo, categoría y color del monto): **descartada** por el PO el 2026-11-20. El usuario ya puede cambiar entre Gasto e Ingreso en la web y en Telegram, y la IA nunca guarda una categoría que no corresponda al tipo.
+
+## Sprint 9 — Lectura confiable
+| ID | Historia | Sprint |
+|----|----------|--------|
+| SP-5 | Spike: elegir la base de datos que reemplazará a Google Sheets y proponer un esquema con separación por usuario. Resultado: PostgreSQL ([ADR-014](decisiones/ADR-014-postgresql-reemplaza-a-sheets.md)). | 9 |
+| BUG-2 | El bot no leía montos escritos con el símbolo antiguo `S/.`. | 9 |
+
+- Las demás historias del sprint (DT-12, DT-14, DT-15 y DT-16) son deuda técnica: ver el resumen al final.
 
 ---
 
@@ -226,10 +236,10 @@ y deja los datos en una hoja estructurada lista para analizar en Power BI.
 -
 
 ## Deuda técnica
-La deuda técnica se registra y prioriza en el repositorio privado. Resumen al 2026-11-15:
+La deuda técnica se registra y prioriza en el repositorio privado. Resumen al 2026-11-29:
 
 | Estado | Cantidad | Ejemplos |
 |--------|----------|----------|
-| ✅ Resuelta | 5 | Exclusión de archivos locales en la imagen Docker · limpieza de la especificación · código del bot bajo control de versiones · autoría de commits vinculada al perfil · tests automatizados y CI (HU-9.4) |
-| 📋 En backlog | 4 | Unificar la lista de categorías y el prompt entre bot y web · retirar código del prototipo inicial · ordenar carpetas locales · que la web también reintente ante errores de red, como el bot |
+| ✅ Resuelta | 9 | Exclusión de archivos locales en la imagen Docker · limpieza de la especificación · código del bot bajo control de versiones · autoría de commits vinculada al perfil · tests automatizados y CI (HU-9.4) · en el Sprint 9: reintento ante errores de red en la web, mismo formato de modelos de IA en bot y web, errores de configuración visibles en el registro de IA, aviso si falta la clave de la IA |
+| 📋 En backlog | 7 | Unificar la lista de categorías y el prompt entre bot y web · retirar código del prototipo inicial · ordenar carpetas locales · datos ficticios para las pruebas visuales · aviso en el bot si falta la clave de la IA · lectura de montos con `S/.` en la web · registrar los cortes de red pasajeros del bot como avisos |
 | ⚖️ Aceptada | 1 | Borradores del bot no persistentes entre despliegues ([ADR-004](decisiones/ADR-004-railway-para-despliegue.md)) |
