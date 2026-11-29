@@ -48,6 +48,7 @@ peruano; el usuario confirma o corrige antes de guardar; los datos quedan tipado
 | [6](docs/sprints/sprint-06.md) | 12–15 nov 2026 | Lectura de vouchers resiliente | v1.1.0 |
 | [7](docs/sprints/sprint-07.md) | 15–20 nov 2026 | Información de IA en las tarjetas | v1.2.0 |
 | [8](docs/sprints/sprint-08.md) | 21–23 nov 2026 | Identidad visual | v1.3.0 |
+| [9](docs/sprints/sprint-09.md) | 24–29 nov 2026 | Lectura confiable | v1.4.0 |
 
 - 📋 [Product Backlog](docs/product_backlog.md) — visión, épicas, historias de usuario con criterios de aceptación y deuda técnica
 - 🔁 [Historial de sprints](docs/sprints/) — objetivo, incremento, evidencia y retrospectiva de cada sprint
@@ -73,7 +74,7 @@ Detalle en [`docs/arquitectura.md`](docs/arquitectura.md).
 
 ## Decisiones de producto destacadas
 - **Telegram antes que una app propia**: validar la lectura de comprobantes en un día, sin construir cámara ni instalación ([ADR-001](docs/decisiones/ADR-001-telegram-como-canal.md)).
-- **Google Sheets como única fuente de datos**: costo cero, edición manual y conector directo a Power BI ([ADR-002](docs/decisiones/ADR-002-google-sheets-como-fuente-unica.md)).
+- **Google Sheets como única fuente de datos**: costo cero, edición manual y conector directo a Power BI ([ADR-002](docs/decisiones/ADR-002-google-sheets-como-fuente-unica.md)). Con varios usuarios en camino, será reemplazada por PostgreSQL con separación por usuario ([ADR-014](docs/decisiones/ADR-014-postgresql-reemplaza-a-sheets.md)).
 - **El usuario siempre confirma**: un error de la IA nunca llega a los datos sin revisión ([ADR-003](docs/decisiones/ADR-003-extractor-gemini-con-alternativa-claude.md)).
 
 ## Próximos pasos

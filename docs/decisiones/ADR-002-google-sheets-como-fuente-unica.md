@@ -1,6 +1,7 @@
 # ADR-002: Google Sheets como fuente única de datos
 
 - **Fecha:** 2026-10-24 · **Estado:** Aceptada (retroactivo) · **Sprint:** 1 (reafirmada en el 3)
+- **Será reemplazada por:** [ADR-014](ADR-014-postgresql-reemplaza-a-sheets.md) (PostgreSQL), decidida en el Sprint 9. Sigue vigente hasta que la base entre en uso.
 
 ## Contexto
 El objetivo final es analizar los gastos en Power BI. Se necesitaba un almacenamiento gratuito, editable a mano,
