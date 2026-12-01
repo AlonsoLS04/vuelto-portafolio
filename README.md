@@ -49,6 +49,7 @@ peruano; el usuario confirma o corrige antes de guardar; los datos quedan tipado
 | [7](docs/sprints/sprint-07.md) | 15–20 nov 2026 | Información de IA en las tarjetas | v1.2.0 |
 | [8](docs/sprints/sprint-08.md) | 21–23 nov 2026 | Identidad visual | v1.3.0 |
 | [9](docs/sprints/sprint-09.md) | 24–29 nov 2026 | Lectura confiable | v1.4.0 |
+| [10](docs/sprints/sprint-10.md) | 29 nov – 1 dic 2026 | Cierre del mes | v1.5.0 |
 
 - 📋 [Product Backlog](docs/product_backlog.md) — visión, épicas, historias de usuario con criterios de aceptación y deuda técnica
 - 🔁 [Historial de sprints](docs/sprints/) — objetivo, incremento, evidencia y retrospectiva de cada sprint
