@@ -144,6 +144,19 @@ y deja los datos en una hoja estructurada lista para analizar en Power BI.
 
 - Las demás historias del sprint (DT-12, DT-14, DT-15 y DT-16) son deuda técnica: ver el resumen al final.
 
+## Épica WRAP — Cierre del mes (Sprint 10)
+> El cierre de cada mes se presenta como una **boleta impresa** cuyo total final se llama **VUELTO**. Nada se abre solo:
+> un aviso discreto invita a verla cuando el usuario quiera.
+
+| ID | Historia | Sprint |
+|----|----------|--------|
+| HU-PRE.13 | Como usuario, quiero que al terminar cada mes se guarde su cierre y verlo en "Mis cierres", para saber cómo me fue cada mes. | 10 |
+| HU-WRAP.1 | Como usuario, quiero ver el cierre de cada mes como una boleta (gastado, lo que más pesó, mi presupuesto y mi vuelto), para entender mi mes de un vistazo y sin estrés. | 10 |
+| HU-WRAP.2 | Como usuario, quiero un aviso discreto arriba del Inicio cuando mi boleta está lista, para verla cuando yo quiera sin que me interrumpa. | 10 |
+| HU-WRAP.3 | Como usuario, quiero que la boleta me sugiera el presupuesto del mes siguiente y me deje aplicarlo o ajustarlo ahí mismo, para planificar de forma realista. | 10 |
+
+- **Decisión del PO:** el cierre se recalcula al abrir la web si cambiaron los movimientos de ese mes, así cubre también las correcciones hechas desde el bot.
+- Pendientes de esta épica: topes por categoría sugeridos con la misma regla y una boleta del año.
 ---
 
 # 🔜 Pendiente
@@ -223,7 +236,7 @@ y deja los datos en una hoja estructurada lista para analizar en Power BI.
 | HU-PRE.9 | Como usuario, quiero copiar el presupuesto y los topes del mes anterior. | C | 2 | Pendiente |
 | HU-PRE.10 | Como usuario, quiero un modo estricto opcional donde todo el presupuesto quede asignado a categorías. | C | 3 | Pendiente |
 | HU-PRE.12 | Como usuario de Vuelto, quiero definir en qué día empieza mi mes de presupuesto, para que coincida con mi día de cobro. | S | 3 | Pendiente |
-| HU-PRE.13 | Como usuario de Vuelto, quiero ver al cerrar cada ciclo cuánto me sobró o cuánto me pasé de mi presupuesto, y consultar ese historial, para saber cómo me fue cada mes. | S | 3 | Pendiente |
+| HU-PRE.13 | Cierre del mes y "Mis cierres". | S | 5 | ✅ Hecha (Sprint 10, ver Épica WRAP) |
 | HU-PRE.14 | Como usuario de Vuelto, quiero activar opcionalmente que el sobrante del ciclo pase al siguiente, para premiar los meses en que gasto menos. | C | 3 | Pendiente |
 
 - **HU-PRE.6** (avance por categoría y alertas al 80 % / 100 %) ya está cubierta por HU-7.1 y HU-7.2 (Sprint 3).

@@ -3,6 +3,15 @@
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y versionado [SemVer](https://semver.org/lang/es/).
 Cada sprint cerrado genera una versión. Las versiones 0.1.0–0.4.0 se registraron de forma retroactiva.
 
+## [1.5.0] - 2026-12-01 — Sprint 10: Cierre del mes
+### Añadido
+- [HU-PRE.13] Cierre de cada mes guardado automáticamente: gastado, presupuesto, vuelto o faltante y gasto por categoría. Se recalcula si se corrige un movimiento de ese mes, también desde el bot.
+- [HU-PRE.13] Sección "Mis cierres" en Presupuesto, con una tarjeta por mes.
+- [HU-WRAP.1] Boleta de cierre a pantalla completa: gastado, lo que más pesó y el vuelto del mes.
+- [HU-WRAP.2] Aviso discreto en el Inicio cuando la boleta del mes está lista, sin ventanas que interrumpan.
+- [HU-WRAP.3] La boleta sugiere el presupuesto del mes siguiente, explica por qué y permite aplicarlo o ajustarlo ahí mismo.
+### Cambiado
+- Se ajustó el orden de los modelos de IA de respaldo en web y bot (configuración, sin código).
 ## [1.4.0] - 2026-11-29 — Sprint 9: Lectura confiable
 ### Añadido
 - [HU-13.7] Web y bot resaltan una fecha leída de una foto que es futura o de hace más de 30 días y ofrecen "Usar hoy".
