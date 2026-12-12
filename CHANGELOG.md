@@ -3,6 +3,21 @@
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y versionado [SemVer](https://semver.org/lang/es/).
 Cada sprint cerrado genera una versión. Las versiones 0.1.0–0.4.0 se registraron de forma retroactiva.
 
+## [1.6.0] - 2026-12-11 — Sprint 11: Base de datos
+### Añadido
+- [HU-SEG.2] Base de datos PostgreSQL propia, sin acceso público, con migraciones versionadas y seguridad por fila en todas las tablas: cada usuario solo puede ver y cambiar sus propios datos.
+- [HU-SEG.3] Migración del histórico desde Google Sheets, repetible y de solo lectura sobre la hoja, con conciliación por mes y moneda.
+- [HU-SEG.6] Backup diario automático con aviso si falla, copia diaria de los movimientos a la hoja como respaldo y restauración probada.
+- [HU-14.1] Cuentas adicionales para llevar por separado las finanzas de otras personas: crear, editar, archivar y eliminar.
+- [HU-14.2] Elegir la cuenta activa en la web y en Telegram; lo nuevo se registra en ella.
+- [HU-14.3] Movimientos, saldos, recurrentes y reportes aislados por cuenta.
+- [HU-PRE.1] Presupuesto por mes y por cuenta, editable y con validación.
+- [HU-PRE.16] Tocar una categoría en *Topes por categoría* muestra sus movimientos del mes.
+### Cambiado
+- [HU-SEG.4] La web y el bot dejan Google Sheets y pasan a la base de datos; la hoja queda como respaldo diario.
+- [DT-20] Si el modelo de IA principal agota su cuota diaria, web y bot pasan de inmediato al de respaldo y lo recuerdan hasta que la cuota se reinicia.
+### Corregido
+- [BUG-3] El control de la alerta del presupuesto va de 0 % a 100 % (antes empezaba en 50 %).
 ## [1.5.0] - 2026-12-01 — Sprint 10: Cierre del mes
 ### Añadido
 - [HU-PRE.13] Cierre de cada mes guardado automáticamente: gastado, presupuesto, vuelto o faltante y gasto por categoría. Se recalcula si se corrige un movimiento de ese mes, también desde el bot.

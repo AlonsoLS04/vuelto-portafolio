@@ -50,6 +50,7 @@ peruano; el usuario confirma o corrige antes de guardar; los datos quedan tipado
 | [8](docs/sprints/sprint-08.md) | 21–23 nov 2026 | Identidad visual | v1.3.0 |
 | [9](docs/sprints/sprint-09.md) | 24–29 nov 2026 | Lectura confiable | v1.4.0 |
 | [10](docs/sprints/sprint-10.md) | 29 nov – 1 dic 2026 | Cierre del mes | v1.5.0 |
+| [11](docs/sprints/sprint-11.md) | 1–11 dic 2026 | Base de datos | v1.6.0 |
 
 - 📋 [Product Backlog](docs/product_backlog.md) — visión, épicas, historias de usuario con criterios de aceptación y deuda técnica
 - 🔁 [Historial de sprints](docs/sprints/) — objetivo, incremento, evidencia y retrospectiva de cada sprint
