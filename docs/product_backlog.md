@@ -157,6 +157,27 @@ y deja los datos en una hoja estructurada lista para analizar en Power BI.
 
 - **Decisión del PO:** el cierre se recalcula al abrir la web si cambiaron los movimientos de ese mes, así cubre también las correcciones hechas desde el bot.
 - Pendientes de esta épica: topes por categoría sugeridos con la misma regla y una boleta del año.
+
+## Sprint 11 — Base de datos y primeras cuentas
+> Vuelto deja Google Sheets y pasa a una base de datos propia sin perder nada; la hoja queda como respaldo diario. Sobre
+> esa base nacen las cuentas: llevar por separado las finanzas de otras personas.
+
+| ID | Historia | Sprint |
+|----|----------|--------|
+| HU-SEG.2 | Crear la base de datos con seguridad por fila en todas las tablas, para que ningún usuario vea ni cambie datos de otro. | 11 |
+| HU-SEG.3 | Migrar el histórico de Google Sheets sin perder movimientos, con conciliación por mes y moneda. | 11 |
+| HU-SEG.6 | Backups diarios con aviso si fallan, restauración probada y copia diaria a la hoja. | 11 |
+| HU-SEG.4 | El bot y la web leen y escriben en la base, con vuelta atrás a la hoja cambiando una sola configuración. | 11 |
+| HU-14.1 | Como usuario, quiero crear, editar y eliminar cuentas adicionales (o archivarlas si tienen movimientos). | 11 |
+| HU-14.2 | Como usuario, quiero escoger la cuenta activa en la web y en Telegram. | 11 |
+| HU-14.3 | Como usuario, quiero que los movimientos, saldos y reportes de cada cuenta estén aislados. | 11 |
+| HU-PRE.1 | Como usuario, quiero un presupuesto mensual fijo y editable por mes (y por cuenta). | 11 |
+| HU-PRE.16 | Como usuario, quiero tocar una categoría en *Topes por categoría* y ver sus movimientos del mes. | 11 |
+| BUG-3 | El control de la alerta del presupuesto empezaba en 50 % en vez de 0 %. | 11 |
+
+- **Orden obligatorio:** ningún canal usó la base hasta tener backups y restauración probados.
+- **Decisión del PO:** nada de cuentas se publica a medias; las cuatro historias de cuentas llegaron juntas a producción, en web y bot.
+- DT-20 (cuota de IA agotada → respaldo inmediato) es deuda técnica: ver el resumen al final.
 ---
 
 # 🔜 Pendiente
@@ -227,7 +248,7 @@ y deja los datos en una hoja estructurada lista para analizar en Power BI.
 
 | ID | Historia | Prioridad | Puntos | Estado |
 |----|----------|-----------|--------|--------|
-| HU-PRE.1 | Como usuario, quiero definir y editar un presupuesto mensual fijo, guardado por mes, para controlar cuánto planeo gastar. | M | 2 | Pendiente |
+| HU-PRE.1 | Presupuesto mensual fijo y editable por mes (y por cuenta). | M | 2 | ✅ Hecha (Sprint 11) |
 | HU-PRE.2 | Como usuario, quiero ver "Ingresos del mes" y "Balance del mes" en tarjetas separadas del presupuesto (incluye HU-PRE.11). | M | 3 | Pendiente |
 | HU-PRE.3 | Como usuario, quiero ver "Disponible de tu presupuesto" y "Gastado S/ X de S/ Y" en tiempo real, en alerta si paso el presupuesto. | M | 3 | Pendiente |
 | HU-PRE.4 | Como usuario, quiero asignar un tope a cada categoría de gasto, guardado por mes. | M | 3 | Pendiente |
