@@ -178,6 +178,25 @@ y deja los datos en una hoja estructurada lista para analizar en Power BI.
 - **Orden obligatorio:** ningún canal usó la base hasta tener backups y restauración probados.
 - **Decisión del PO:** nada de cuentas se publica a medias; las cuatro historias de cuentas llegaron juntas a producción, en web y bot.
 - DT-20 (cuota de IA agotada → respaldo inmediato) es deuda técnica: ver el resumen al final.
+
+## Sprint 12 — Base segura y presupuesto por cuenta
+> Se cierra la seguridad de la base, registrar un movimiento deja de tener sorpresas y cada cuenta muestra en Inicio
+> cómo va su presupuesto y sus topes.
+
+| ID | Historia | Sprint |
+|----|----------|--------|
+| HU-SEG.7 | Como dueño del producto, quiero que los tokens y claves vivan solo en la configuración del servidor y nunca en el repositorio. | 12 |
+| HU-PRE.3 | Como usuario, quiero ver "Disponible de tu presupuesto" en tiempo real en cada cuenta, en alerta si me paso. | 12 |
+| HU-PRE.4 | Como usuario, quiero asignar un tope a cada categoría de gasto, guardado por mes y por cuenta. | 12 |
+| HU-14.6 | Como usuario, quiero mover un movimiento registrado por error a otra cuenta, sin borrarlo y volver a registrarlo. | 12 |
+| HU-14.8 | Como usuario con varias cuentas, quiero ver en Inicio una tarjeta por cuenta con lo usado y lo asignado, y cambiar de cuenta con un toque. | 12 |
+| HU-PRE.17 | Como usuario, quiero ver los cobros que ya registré con fecha futura, para saber cuánto tengo comprometido. | 12 |
+| HU-UX.1 | Como usuario, quiero botones − / + del monto que respondan en el celular. | 12 |
+| BUG-4 | La casilla del monto aceptaba negativos y los descartaba en silencio. | 12 |
+| BUG-5 | Tras fallar la lectura de una foto, la vista previa del gasto escrito mostraba esa foto. | 12 |
+
+- **Decisión del PO:** toda historia visual se valida con capturas antes del Pull Request (retrospectiva del Sprint 12).
+- DT-22 (simulación de la migración con la base antes y después) es deuda técnica: ver el resumen al final.
 ---
 
 # 🔜 Pendiente
@@ -250,8 +269,8 @@ y deja los datos en una hoja estructurada lista para analizar en Power BI.
 |----|----------|-----------|--------|--------|
 | HU-PRE.1 | Presupuesto mensual fijo y editable por mes (y por cuenta). | M | 2 | ✅ Hecha (Sprint 11) |
 | HU-PRE.2 | Como usuario, quiero ver "Ingresos del mes" y "Balance del mes" en tarjetas separadas del presupuesto (incluye HU-PRE.11). | M | 3 | Pendiente |
-| HU-PRE.3 | Como usuario, quiero ver "Disponible de tu presupuesto" y "Gastado S/ X de S/ Y" en tiempo real, en alerta si paso el presupuesto. | M | 3 | Pendiente |
-| HU-PRE.4 | Como usuario, quiero asignar un tope a cada categoría de gasto, guardado por mes. | M | 3 | Pendiente |
+| HU-PRE.3 | "Disponible de tu presupuesto" en tiempo real, por cuenta, en alerta si me paso. | M | 1 | ✅ Hecha (Sprint 12) |
+| HU-PRE.4 | Topes por categoría guardados por mes y por cuenta. | M | 3 | ✅ Hecha (Sprint 12) |
 | HU-PRE.5 | Como usuario, quiero ver "Sin asignar" (presupuesto − topes) y una alerta si asigné de más. | M | 2 | Pendiente |
 | HU-PRE.7 | Como usuario, quiero que el bot me responda cuánto me queda del total y de la categoría al registrar un gasto. | S | 3 | Pendiente |
 | HU-PRE.9 | Como usuario, quiero copiar el presupuesto y los topes del mes anterior. | C | 2 | Pendiente |
@@ -262,7 +281,7 @@ y deja los datos en una hoja estructurada lista para analizar en Power BI.
 
 - **HU-PRE.6** (avance por categoría y alertas al 80 % / 100 %) ya está cubierta por HU-7.1 y HU-7.2 (Sprint 3).
 - **HU-PRE.11** (balance del mes) se fusionó en HU-PRE.2.
-- Hoy el presupuesto y los topes son globales: HU-PRE.1 y HU-PRE.4 los pasan a **por mes**.
+- El presupuesto (HU-PRE.1) y los topes (HU-PRE.4) ya se guardan **por mes y por cuenta**.
 - **Decisiones del PO (2026-11-08, resueltas):** el mes de presupuesto es un **ciclo con día de inicio configurable** (por defecto 1; día fijo; si el mes no tiene ese día empieza el último día; se nombra por el mes en que termina, ej. "Noviembre · 22 oct – 21 nov"). El **sobrante no se acumula** ni el exceso se arrastra; al cerrar cada ciclo se guarda "Te sobró / Te pasaste" como historial. Una **sola función de ciclo** calcula todo lo "del mes" desde la primera historia de presupuesto; los movimientos guardan su fecha real.
 
 ## Backlog de mejoras (lenguaje natural del PO)

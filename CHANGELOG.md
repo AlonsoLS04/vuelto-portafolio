@@ -3,6 +3,21 @@
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y versionado [SemVer](https://semver.org/lang/es/).
 Cada sprint cerrado genera una versión. Las versiones 0.1.0–0.4.0 se registraron de forma retroactiva.
 
+## [1.7.0] - 2026-12-20 — Sprint 12: Base segura y presupuesto por cuenta
+### Añadido
+- [HU-PRE.4] Topes por categoría guardados por mes y por cuenta, con barras y alertas al 80 % y al 100 % en todas las cuentas.
+- [HU-14.6] Mover un movimiento a otra cuenta desde su editor; los totales y los cierres se recalculan.
+- [HU-14.8] Una tarjeta por cuenta en Inicio: la activa en grande y las demás en pequeño con lo usado y lo asignado; tocar cambia de cuenta.
+- [HU-PRE.17] Tarjeta "Programado" en Inicio con los gastos ya registrados para meses siguientes, su lista y una etiqueta en *Movimientos*.
+- [HU-UX.1] Botones − / + propios para el monto que conservan decimales, repiten al mantener y no abren el teclado.
+- [HU-SEG.7] Auditoría de secretos en el código y el historial de web y bot, sin hallazgos.
+### Cambiado
+- [DT-22] La simulación de la migración muestra la base antes y después y cuántos movimientos faltan o sobran; con la base como fuente, aplicarla queda bloqueado salvo que se fuerce.
+- [HU-PRE.3] "Disponible de tu presupuesto" y su alerta, verificados con pruebas en cualquier cuenta.
+### Corregido
+- [BUG-4] La casilla del monto ya no acepta negativos y avisa si el monto no vale, en vez de descartarlo en silencio.
+- [BUG-5] Si la lectura de una foto falla y se escribe el gasto, la vista previa muestra lo escrito.
+
 ## [1.6.0] - 2026-12-11 — Sprint 11: Base de datos
 ### Añadido
 - [HU-SEG.2] Base de datos PostgreSQL propia, sin acceso público, con migraciones versionadas y seguridad por fila en todas las tablas: cada usuario solo puede ver y cambiar sus propios datos.
