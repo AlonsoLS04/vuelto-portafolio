@@ -13,7 +13,8 @@
 | [9](sprint-09.md) | 2026-11-24 → 29 | Lectura confiable | v1.4.0 | ✅ Cerrado |
 | [10](sprint-10.md) | 2026-11-29 → 12-01 | Cierre del mes | v1.5.0 | ✅ Cerrado |
 | [11](sprint-11.md) | 2026-12-01 → 12-11 | Base de datos | v1.6.0 | ✅ Cerrado |
-| [12](../sprint_actual.md) | por definir | por definir | — | ⏳ Por planificar |
+| [12](sprint-12.md) | 2026-12-12 → 12-20 | Base segura y presupuesto por cuenta | v1.7.0 | ✅ Cerrado |
+| [13](../sprint_actual.md) | por definir | por definir | — | ⏳ Por planificar |
 
 > **Cómo se reconstruyeron los Sprints 1–4.** Se desarrollaron como iteraciones cortas con asistencia de IA
 > (Claude) y se documentaron en formato Scrum el 2026-11-07. Las fechas, el alcance y el incremento salen de
